@@ -15,7 +15,9 @@ import {ConfirmModal} from './components/ConfirmModal';
 import {DashboardView} from './components/DashboardView';
 import {EstimationView} from './components/EstimationView';
 import {LockScreen} from './components/LockScreen';
+import {OfflineIndicator} from './components/OfflineIndicator';
 import {PartnershipView} from './components/PartnershipView';
+import {PWAInstallButton} from './components/PWAInstallButton';
 import {Toast, type ToastMessage} from './components/Toast';
 import {WorkshopDetailDrawer} from './components/WorkshopDetailDrawer';
 import {WorkshopFormModal} from './components/WorkshopFormModal';
@@ -535,14 +537,17 @@ export default function App() {
             </h1>
           </div>
 
-          <button
-            type="button"
-            onClick={() => openNewWorkshopModal()}
-            className="btn-primary inline-flex shrink-0 items-center gap-2 whitespace-nowrap px-4 py-2.5 text-xs font-medium sm:px-5 sm:text-sm"
-          >
-            <FolderPlus className="h-4 w-4" />
-            <span>ورش جديد</span>
-          </button>
+          <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+            <PWAInstallButton />
+            <button
+              type="button"
+              onClick={() => openNewWorkshopModal()}
+              className="btn-primary inline-flex shrink-0 items-center gap-2 whitespace-nowrap px-4 py-2.5 text-xs font-medium sm:px-5 sm:text-sm"
+            >
+              <FolderPlus className="h-4 w-4" />
+              <span>ورش جديد</span>
+            </button>
+          </div>
         </header>
 
         {/* Active View */}
@@ -658,6 +663,7 @@ export default function App() {
       />
 
       <Toast toast={toast} onDismiss={() => setToast(null)} />
+      <OfflineIndicator />
     </div>
   );
 }
