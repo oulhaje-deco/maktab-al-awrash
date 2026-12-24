@@ -1,0 +1,6 @@
+{
+  "name": "الأوراش — إدارة المشاريع والشراكة",
+  "description": "تطبيق عربي متكامل لتتبع الأوراش والمصاريف والأرباح، إدارة نسب الشراكة، تقدير أثمنة الأشغال، النسخ الاحتياطي، وقفل التطبيق بكلمة مرور محلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
